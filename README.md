@@ -36,5 +36,3 @@ The application also provides a statistics section that shows the Total number o
 4. Mark tasks as completed when finished
 5. Delete tasks if they are no longer needed
 6. Task statistics will update automatically
-
-Project completed and fully functional.
